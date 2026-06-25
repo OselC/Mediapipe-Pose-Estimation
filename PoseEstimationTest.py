@@ -3,7 +3,7 @@ import mediapipe as mp
 import time
 import PoseModule as pm
 
-cap = cv2.VideoCapture('Pose Videos/Dancing.mp4')
+cap = cv2.VideoCapture(0)
 pTime = 0
 detector = pm.poseDetector()
 
